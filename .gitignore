@@ -1,2 +1,48 @@
+# OS files
 .DS_Store
+Thumbs.db
+Desktop.ini
+
+# Dependencies
 node_modules/
+.pnp/
+.pnp.*
+
+# Environment and local configuration
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Build output
+dist/
+build/
+out/
+coverage/
+.vite/
+*.tsbuildinfo
+
+# Server runtime output
+*.log
+logs/
+*.pid
+*.pid.lock
+*.seed
+
+# Package manager and tool caches
+.npm/
+.yarn/
+.pnpm-store/
+.cache/
+
+# Editor and IDE files
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+
+# Local tooling and certificates
+.vercel/
+*.local
+*.pem
