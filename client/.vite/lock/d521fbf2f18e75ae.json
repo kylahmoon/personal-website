@@ -1,0 +1,14 @@
+{
+  "command": "dev",
+  "root": "/Users/kylahmoon/Desktop/Code/personal-website/kylah-site/client",
+  "configFile": null,
+  "mode": "development",
+  "pid": 92150,
+  "startTime": "darwin:Sun Dec 13 22:50:37 2026",
+  "urls": {
+    "local": [
+      "http://localhost:5173/"
+    ],
+    "network": []
+  }
+}
